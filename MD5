@@ -1,0 +1,7 @@
+fa4f6d45567da83f357cb00f8a67069a *DESCRIPTION
+c4851d7d7bd16d140b89f510b03bc703 *NAMESPACE
+9d177c4b88a3717cb7ecb10bfa6392b8 *R/Dicot_MethPred.R
+eab255c72b3943c2139864360f7f0422 *R/Monocot_MethPred.R
+526a3f5a417c2ef847cacfc3813124ea *inst/exdata/test.fasta
+61a704801233a14cec223efc27d32623 *man/Dicot_MethPred.Rd
+7e71535b82fdeca20e3cf3c3443261fb *man/Monocot_MethPred.Rd
